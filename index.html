@@ -1,0 +1,105 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ReportForge — Client reports from messy exports, inside Claude</title>
+<meta name="description" content="Turn messy CSV/XLSX exports into designed white-label client report PDFs + editable PPTX, locally inside Claude. Unlimited clients. One-time price.">
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#070B14;color:#E7ECF5;line-height:1.55}
+a{color:#A78BFA}.wrap{max-width:1120px;margin:auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.logo{font-weight:900;font-size:22px;letter-spacing:-.5px}.logo span{color:#8B5CF6}
+.btn{display:inline-block;background:linear-gradient(135deg,#7C3AED,#DB2777);color:#fff;padding:14px 26px;border-radius:12px;font-weight:800;text-decoration:none;box-shadow:0 10px 34px #7c3aed55}
+.btn2{display:inline-block;border:1px solid #334155;color:#E7ECF5;padding:13px 24px;border-radius:12px;font-weight:700;text-decoration:none}
+.hero{text-align:center;padding:70px 0 40px}
+.pill{display:inline-block;border:1px solid #4C1D95;background:#1E1B4B;color:#C4B5FD;padding:6px 14px;border-radius:99px;font-size:13px;font-weight:700}
+h1{font-size:clamp(38px,6vw,66px);line-height:1.05;letter-spacing:-2px;margin:22px 0}
+h1 .grad{background:linear-gradient(90deg,#A78BFA,#F472B6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:#94A3B8;font-size:19px;max-width:720px;margin:0 auto 30px}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.trust{color:#64748B;font-size:14px;margin-top:18px}
+.ba{display:grid;grid-template-columns:1fr 60px 1fr;gap:0;align-items:center;margin:56px 0}
+.card{background:#0F172A;border:1px solid #1E293B;border-radius:18px;padding:24px;text-align:left}
+.card h3{font-size:14px;text-transform:uppercase;letter-spacing:1.5px;color:#64748B;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:13px;color:#94A3B8;font-family:ui-monospace,monospace}
+td{padding:5px 4px;border-bottom:1px solid #1E293B}
+.arrow{text-align:center;font-size:34px;color:#8B5CF6}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.kpi{background:#1E293B;border-radius:12px;padding:14px}.kpi b{font-size:24px;display:block}
+.kpi small{color:#94A3B8;text-transform:uppercase;letter-spacing:1px;font-size:11px}
+.up{color:#34D399;font-weight:800;font-size:13px}
+section{padding:56px 0}h2{font-size:36px;letter-spacing:-1px;text-align:center;margin-bottom:14px}
+.lead{text-align:center;color:#94A3B8;max-width:680px;margin:0 auto 36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.feat{background:#0F172A;border:1px solid #1E293B;border-radius:16px;padding:24px}
+.feat h3{margin-bottom:8px}.feat p{color:#94A3B8;font-size:15px}
+.price{max-width:460px;margin:auto;background:linear-gradient(180deg,#171233,#0F172A);border:1px solid #4C1D95;border-radius:22px;padding:36px;text-align:center}
+.big{font-size:56px;font-weight:900;letter-spacing:-2px}.strike{color:#64748B;text-decoration:line-through;font-size:22px}
+.price ul{text-align:left;color:#CBD5E1;margin:22px 0 26px 20px}.price li{margin:8px 0}
+.vs{color:#94A3B8;text-align:center;margin-top:18px;font-size:15px}
+pre{background:#020617;border:1px solid #1E293B;border-radius:14px;padding:20px;overflow:auto;font-size:13.5px;color:#A5B4FC;max-width:760px;margin:auto}
+details{background:#0F172A;border:1px solid #1E293B;border-radius:14px;padding:18px 22px;margin:12px auto;max-width:760px}
+summary{font-weight:800;cursor:pointer}details p{color:#94A3B8;margin-top:10px}
+footer{border-top:1px solid #1E293B;padding:34px 0;color:#64748B;text-align:center;font-size:14px}
+@media(max-width:760px){.ba{grid-template-columns:1fr}.arrow{transform:rotate(90deg);padding:10px}}
+</style></head><body><div class="wrap">
+<nav><div class="logo">Report<span>Forge</span></div><a class="btn2" href="#pricing">Get lifetime access</a></nav>
+<div class="hero">
+<span class="pill">MCP server for Claude &amp; ChatGPT · Runs 100% locally</span>
+<h1>Messy export in.<br><span class="grad">Client-ready report out.</span></h1>
+<p class="sub">Drop the ugly CSV/XLSX your tools export. ReportForge computes every KPI and month-on-month delta deterministically, flags anomalies, and forges a designed white-label PDF + editable PPTX — with your agency brand, for unlimited clients.</p>
+<div class="cta"><a class="btn" href="#pricing">Get ReportForge — $49 lifetime</a><a class="btn2" href="https://github.com/oumar9018-cmd/reportforge">Install free (2 reports/mo)</a></div>
+<p class="trust">No connectors · No OAuth · No per-client fees · Client data never leaves your computer</p>
+<div class="ba">
+<div class="card"><h3>Before — the export</h3><table>
+<tr><td>2026-11</td><td>"13,260"</td><td>2.66%</td><td>8.1</td><td>"$20,115"</td></tr>
+<tr><td>2026-12</td><td>"19,840"</td><td>3.24%</td><td>6.8</td><td>"$31,860"</td></tr>
+<tr><td colspan="5">…currency symbols, commas, blank rows, broken headers</td></tr></table></div>
+<div class="arrow">→</div>
+<div class="card"><h3>After — your branded report</h3><div class="kpis">
+<div class="kpi"><small>Clicks</small><b>19,840</b><span class="up">+49.6% vs prev</span></div>
+<div class="kpi"><small>Revenue</small><b>$31,860</b><span class="up">+58.4% vs prev</span></div>
+<div class="kpi"><small>Avg position</small><b>6.8</b><span class="up">improved from 8.1</span></div>
+<div class="kpi"><small>Conversions</small><b>512</b><span class="up">+50.1% vs prev</span></div>
+</div></div></div></div>
+
+<section><h2>Why agencies switch</h2><p class="lead">AgencyAnalytics charges ~$20 per client, every month. Whatagraph starts around $229/mo. ReportForge is one payment, unlimited clients, forever.</p>
+<div class="grid">
+<div class="feat"><h3>🔒 Private by design</h3><p>Runs locally as an MCP server. No account connections, no OAuth tokens, no client data uploaded anywhere.</p></div>
+<div class="feat"><h3>🧮 Numbers you can defend</h3><p>KPIs, deltas and derived metrics are computed by code from your file — never invented by the AI. Source appendix in every report.</p></div>
+<div class="feat"><h3>🎨 White-label, designed</h3><p>Your agency name and brand colour on a premium cover, KPI cards, trend chart, insights and anomaly flags.</p></div>
+<div class="feat"><h3>📊 PDF + editable PPTX</h3><p>Send the PDF. Present from the PPTX. Edit anything before the client call.</p></div>
+<div class="feat"><h3>🗂 6 templates</h3><p>SEO, PPC, Social, Ecommerce, General monthly, and a One-page executive summary.</p></div>
+<div class="feat"><h3>⚠ Anomaly flags</h3><p>≥30% swings and statistical outliers are flagged so you verify tracking before the client asks.</p></div>
+</div></section>
+
+<section id="install"><h2>Install in 2 minutes</h2><p class="lead">Works with Claude Desktop, Claude Code and any MCP client. Your existing AI plan does the writing; ReportForge does the maths and design.</p>
+<pre>git clone https://github.com/oumar9018-cmd/reportforge.git &amp;&amp; cd reportforge
+python3 -m venv .venv &amp;&amp; .venv/bin/pip install -r requirements.txt
+
+# Claude Desktop config (claude_desktop_config.json):
+{
+  "mcpServers": {
+    "reportforge": {
+      "command": "/absolute/path/reportforge/.venv/bin/python",
+      "args": ["/absolute/path/reportforge/server.py"]
+    }
+  }
+}</pre>
+<p class="lead" style="margin-top:20px">Then ask Claude: <em>“Use ReportForge to make an SEO report for Acme from this export, agency Northbeam Growth, colour #6D28D9.”</em></p></section>
+
+<section id="pricing"><h2>One price. Unlimited clients.</h2><p class="lead">Launch pricing for the first 50 agencies.</p>
+<div class="price"><div class="strike">$99</div><div class="big">$49</div>
+<p style="color:#94A3B8">lifetime · India ₹3,499</p>
+<ul><li>Unlimited clients &amp; reports</li><li>All 6 templates, PDF + PPTX</li><li>White-label branding, no watermark</li><li>Anomaly flags + source appendix</li><li>Free tier included: 2 reports/mo</li><li>All v1 updates included</li></ul>
+<a class="btn" id="checkout" href="CHECKOUT_URL_PLACEHOLDER" style="width:100%">Get lifetime access — $49</a>
+<!-- CHECKOUT: replace CHECKOUT_URL_PLACEHOLDER with the Dodo Payments checkout link (one line) -->
+<p class="vs">vs AgencyAnalytics ≈ $20/client/mo · Whatagraph ≈ $229/mo<br>One client for 3 months already pays for ReportForge.</p></div></section>
+
+<section><h2>FAQ</h2>
+<details><summary>Does my client data get uploaded?</summary><p>No. ReportForge is a local MCP server on your computer. Files are read and reports written locally.</p></details>
+<details><summary>Which exports work?</summary><p>Any CSV/XLSX with a month/period/date column and numeric metrics — Google Search Console, GA4, Meta Ads, Google Ads, Shopify, or your own spreadsheet. Currency, commas, % and blank rows are cleaned automatically.</p></details>
+<details><summary>Can the AI invent numbers?</summary><p>No. All figures are computed deterministically from your file. The AI only writes insight sentences using those computed values.</p></details>
+<details><summary>What do I need?</summary><p>Python 3.10+ and an MCP client such as Claude Desktop or Claude Code. Your existing AI subscription covers the writing.</p></details>
+<details><summary>Free tier?</summary><p>2 reports per month with a small watermark. Pro removes the limit and watermark, forever, for one payment.</p></details>
+</section>
+<footer>ReportForge · Built for agencies &amp; freelancers · Runs locally, priced once.</footer>
+</div></body></html>

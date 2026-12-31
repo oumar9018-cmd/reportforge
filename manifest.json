@@ -1,0 +1,1 @@
+{"name":"reportforge","version":"1.0.0","description":"Turn messy CSV/XLSX exports into designed white-label client report PDF + PPTX, locally inside Claude. Unlimited clients, one-time price.","author":{"name":"DIGITAL BILLIONAIRE"},"server":{"type":"python","entry_point":"server.py"},"tools":["list_templates","ingest_file","compute_kpis","generate_report"]}
